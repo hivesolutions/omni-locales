@@ -196,6 +196,7 @@
     "invalid recursion string format": "Formato de recorrência inválido",
     "invalid regular expression": "Expressão regular inválida",
     "invalid tags": "Etiquetas inválidas",
+    "job title is not enabled": "Cargo não está ativo",
     "maximum delivery time is before minimum delivery time": "Tempo máximo de entrega é inferior ao mínimo",
     "merchandise does not belong to category": "Mercadoria não pertence à categoria",
     "merchandise does not belong to group": "Mercadoria não pertence ao grupo",
