@@ -188,6 +188,7 @@
     "document is invalid": "Document is invalid",
     "either merchandise or item reference is required": "Either merchandise or item reference is required",
     "employee is its own manager": "Employee is its own manager",
+    "employee is not working": "Employee is not working",
     "employee is the leader of a team that includes this one": "Employee is the leader of a team that includes this one",
     "employee is the leader of the team": "Employee is the leader of the team",
     "functional unit has no complete address": "Functional unit has no complete address",
