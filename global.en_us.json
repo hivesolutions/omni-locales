@@ -217,6 +217,7 @@
     "quantity is greater than quantity remaining in consignments": "Quantity is greater than quantity remaining in consignments",
     "quantity is greater than quantity remaining in purchases": "Quantity is greater than quantity remaining in purchases",
     "restock is not open": "Restock is not open",
+    "role is not enabled": "Role is not enabled",
     "tags of an existing operation must be changed as a whole": "Tags of an existing operation must be changed as a whole",
     "tag is not defined": "Tag is not defined",
     "tag is repeated": "Tag is repeated",
