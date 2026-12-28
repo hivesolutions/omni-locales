@@ -188,6 +188,7 @@
     "document is invalid": "Documento é inválido",
     "either merchandise or item reference is required": "Mercadoria ou referência do artigo é obrigatória",
     "employee is its own manager": "Funcionário é gestor de si próprio",
+    "employee is not working": "Funcionário não está a trabalhar",
     "employee is the leader of a team that includes this one": "Funcionário é responsável de uma equipa que inclui esta",
     "employee is the leader of the team": "Funcionário é responsável da equipa",
     "functional unit has no complete address": "Unidade funcional não tem morada completa",
